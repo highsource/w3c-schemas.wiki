@@ -1,6 +1,6 @@
 # Using w3c schemas in JavaScript Programs
 
-* [[Using w3c-schemas in Node.JS]]
-* [[Using w3c-schemas in Browser]]
+* [[Using W3C Schemas in Node.JS]]
+* [[Using W3C Schemas in Browser]]
   * [[Vanilla Browser Usage]]
-  * [[Using w3c-schemas with Browserify]]
+  * [[Using W3C Schemas with Browserify]]
